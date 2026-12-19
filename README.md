@@ -8,7 +8,6 @@
 - 💻 Currently focusing on C++ fundamentals and Data Structures & Algorithms.
 - 🤖 Exploring Generative AI, LLMs, Prompt Engineering and LangChain.
 - 🌱 Interested in software development, problem-solving and emerging AI technologies.
-- 📚 Currently enrolled in an NPTEL course.
 - 🎯 Learning, experimenting and working towards becoming a better software engineer.
 
 📊 GitHub Stats & Trophies

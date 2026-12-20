@@ -4,11 +4,9 @@
 
 📌 About Me
 
-- 🎓 B.Tech Computer Science & Engineering student at C. V. Raman Global University, Odisha.
-- 💻 Currently focusing on C++ fundamentals and Data Structures & Algorithms.
-- 🤖 Exploring Generative AI, LLMs, Prompt Engineering and LangChain.
-- 🌱 Interested in software development, problem-solving and emerging AI technologies.
-- 🎯 Learning, experimenting and working towards becoming a better software engineer.
+- 🎓 B.Tech CSE student at C. V. Raman Global University, Odisha, aiming for a **software engineering internship**.
+- 💻 Learning DSA in C++ since December 2026 ![LeetCode solved](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fleetcode-stats.tashif.codes%2FBeyondBrute69&query=%24.totalSolved&label=LeetCode%20solved&logo=leetcode&color=orange). Solutions with notes: [DSA-CPP](https://github.com/BeyondBrute69/DSA-CPP).
+- 🤖 Learning LLM application development with LangChain since December 2026.
 
 📊 GitHub Stats & Trophies
 
